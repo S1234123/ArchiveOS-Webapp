@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | ArchiveOS</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <aside class="auth-aside">
+        <a class="brand" href="index.html">
+            <img src="assets/logo-mark.svg" alt="">
+            ArchiveOS
+        </a>
+        <div>
+            <h2>Your documents, kept private.</h2>
+            <p>Insurance, contracts, IDs and records, stored in one archive that only you can open.</p>
+        </div>
+    </aside>
+
+    <main class="auth-main">
+        <div class="auth-card">
+            <a class="brand auth-brand" href="index.html">
+                <img src="assets/logo-mark.svg" alt="">
+                ArchiveOS
+            </a>
+
+            <h1>Sign in</h1>
+            <p class="auth-subtitle">Welcome back. Enter your details to open your archive.</p>
+
+            <form id="loginForm">
+                <label for="email">Email address</label>
+                <input id="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="Your password" autocomplete="current-password" required>
+
+                <button id="loginButton" class="auth-submit" type="submit">
+                    Sign in
+                </button>
+
+                <p id="message" class="auth-message" role="status"></p>
+            </form>
+
+            <p class="auth-footer">
+                Don't have an account? <a href="register.html">Create one</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create account | ArchiveOS</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+    <aside class="auth-aside">
+        <a class="brand" href="index.html">
+            <img src="assets/logo-mark.svg" alt="">
+            ArchiveOS
+        </a>
+        <div>
+            <h2>One place for the paperwork that matters.</h2>
+            <p>Upload a file, give it a title, and find it again in seconds. No clutter, no sharing by default.</p>
+        </div>
+    </aside>
+
+    <main class="auth-main">
+        <div class="auth-card">
+            <a class="brand auth-brand" href="index.html">
+                <img src="assets/logo-mark.svg" alt="">
+                ArchiveOS
+            </a>
+
+            <h1>Create your account</h1>
+            <p class="auth-subtitle">Start organising your important files in one place.</p>
+
+            <form id="registerForm">
+                <label for="displayName">Display name</label>
+                <input id="displayName" type="text" placeholder="Your name" autocomplete="name" required maxlength="60">
+
+                <label for="email">Email address</label>
+                <input id="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required>
+
+                <button id="registerButton" class="auth-submit" type="submit">
+                    Create account
+                </button>
+
+                <p id="message" class="auth-message" role="status"></p>
+            </form>
+
+            <p class="auth-footer">
+                Already have an account? <a href="login.html">Sign in</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>

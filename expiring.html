@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expiring soon | ArchiveOS</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Expiring soon</h1>
+                <p class="topbar-subtitle">Documents with an expiry date, soonest first.</p>
+            </div>
+        </header>
+
+        <div class="panel">
+            <div id="expiryGroups"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <div class="empty-icon"><svg class="icon"><use href="#i-hourglass"/></svg></div>
+                <h4>No expiry dates yet</h4>
+                <p>Add an expiry date when you upload a document, or edit an existing one.</p>
+                <a href="documents.html" class="secondary-button">Go to all documents</a>
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/common.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/detail.js"></script>
+<script src="js/expiring.js"></script>
+
+</body>
+</html>

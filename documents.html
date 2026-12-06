@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All documents | ArchiveOS</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1 id="pageTitle">All documents</h1>
+                <p class="topbar-subtitle" id="pageSubtitle">Everything in your archive.</p>
+            </div>
+
+            <div class="topbar-actions">
+                <button class="primary-button" id="uploadButton">
+                    <svg class="icon"><use href="#i-plus"/></svg>
+                    Upload document
+                </button>
+            </div>
+        </header>
+
+        <div class="toolbar">
+            <div class="search-field">
+                <svg class="icon"><use href="#i-search"/></svg>
+                <input type="search" id="searchInput" placeholder="Search by title, file name or description" aria-label="Search documents">
+            </div>
+            <select id="folderFilter" aria-label="Filter by folder"></select>
+            <select id="tagFilter" aria-label="Filter by tag"></select>
+            <select id="collectionFilter" aria-label="Filter by collection"></select>
+            <select id="sortSelect" aria-label="Sort documents">
+                <option value="newest">Newest first</option>
+                <option value="oldest">Oldest first</option>
+                <option value="name">Name A to Z</option>
+                <option value="expiry">Expiry date</option>
+                <option value="size">Largest first</option>
+            </select>
+        </div>
+
+        <div class="panel">
+            <div class="panel-header">
+                <h3 id="resultCount">Documents</h3>
+            </div>
+
+            <div id="documentList" class="document-list"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <div class="empty-icon"><svg class="icon"><use href="#i-file"/></svg></div>
+                <h4 id="emptyTitle">Your archive is empty</h4>
+                <p id="emptyText">Upload your first document to get started.</p>
+                <button class="secondary-button" id="emptyUploadButton">Upload a document</button>
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/common.js"></script>
+<script src="js/uploader.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/detail.js"></script>
+<script src="js/documents.js"></script>
+
+</body>
+</html>

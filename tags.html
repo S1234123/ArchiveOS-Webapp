@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tags | ArchiveOS</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Tags</h1>
+                <p class="topbar-subtitle">Short labels you can add to any document.</p>
+            </div>
+
+            <div class="topbar-actions">
+                <button class="primary-button" id="newTagButton">
+                    <svg class="icon"><use href="#i-plus"/></svg>
+                    New tag
+                </button>
+            </div>
+        </header>
+
+        <div class="panel">
+            <div class="panel-header">
+                <h3 id="tagCount">Tags</h3>
+            </div>
+
+            <div id="tagList" class="document-list"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <div class="empty-icon"><svg class="icon"><use href="#i-tag"/></svg></div>
+                <h4>No tags yet</h4>
+                <p>Create a tag such as "Urgent" or "Tax", then add it to documents.</p>
+                <button class="secondary-button" id="emptyNewTagButton">Create a tag</button>
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/common.js"></script>
+<script src="js/tags.js"></script>
+
+</body>
+</html>

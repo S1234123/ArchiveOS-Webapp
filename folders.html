@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folders | ArchiveOS</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Folders</h1>
+                <p class="topbar-subtitle">Group your documents by where they belong.</p>
+            </div>
+
+            <div class="topbar-actions">
+                <button class="primary-button" id="newFolderButton">
+                    <svg class="icon"><use href="#i-plus"/></svg>
+                    New folder
+                </button>
+            </div>
+        </header>
+
+        <div class="panel">
+            <div class="panel-header">
+                <h3 id="folderCount">Folders</h3>
+            </div>
+
+            <div id="folderList" class="document-list"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <div class="empty-icon"><svg class="icon"><use href="#i-folder"/></svg></div>
+                <h4>No folders yet</h4>
+                <p>Create a folder, then choose it when you upload a document.</p>
+                <button class="secondary-button" id="emptyNewFolderButton">Create a folder</button>
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/common.js"></script>
+<script src="js/folders.js"></script>
+
+</body>
+</html>

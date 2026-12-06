@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trash | ArchiveOS</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Trash</h1>
+                <p class="topbar-subtitle">Restore documents, or delete them for good.</p>
+            </div>
+
+            <div class="topbar-actions">
+                <button class="secondary-button danger-text" id="emptyTrashButton" hidden>Empty Trash</button>
+            </div>
+        </header>
+
+        <div class="panel">
+            <p class="page-note" id="trashNote" hidden>
+                Documents in Trash stay here until you delete them forever, and still use storage.
+            </p>
+
+            <div id="documentList" class="document-list"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+                <div class="empty-icon"><svg class="icon"><use href="#i-trash"/></svg></div>
+                <h4>Trash is empty</h4>
+                <p>Documents you delete from your archive will appear here.</p>
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/common.js"></script>
+<script src="js/trash.js"></script>
+
+</body>
+</html>

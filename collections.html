@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | ArchiveOS</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+
+        <!-- List of collections -->
+        <section id="listView">
+            <header class="topbar">
+                <div>
+                    <h1>Collections</h1>
+                    <p class="topbar-subtitle">Group related documents, like a tax year or a house purchase.</p>
+                </div>
+
+                <div class="topbar-actions">
+                    <button class="primary-button" id="newCollectionButton">
+                        <svg class="icon"><use href="#i-plus"/></svg>
+                        New collection
+                    </button>
+                </div>
+            </header>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3 id="collectionCount">Collections</h3>
+                </div>
+
+                <div id="collectionList" class="document-list"></div>
+
+                <div class="empty-state" id="emptyState" hidden>
+                    <div class="empty-icon"><svg class="icon"><use href="#i-layers"/></svg></div>
+                    <h4>No collections yet</h4>
+                    <p>A document can belong to a folder and to any number of collections.</p>
+                    <button class="secondary-button" id="emptyNewCollectionButton">Create a collection</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- One collection -->
+        <section id="detailView" hidden>
+            <a href="collections.html" class="back-link">All collections</a>
+
+            <header class="topbar">
+                <div>
+                    <h1 id="detailName"></h1>
+                    <p class="topbar-subtitle" id="detailDescription"></p>
+                </div>
+
+                <div class="topbar-actions">
+                    <button class="secondary-button" id="editCollectionButton">Rename</button>
+                    <button class="primary-button" id="addDocumentsButton">
+                        <svg class="icon"><use href="#i-plus"/></svg>
+                        Add documents
+                    </button>
+                </div>
+            </header>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3 id="detailCount">Documents</h3>
+                </div>
+
+                <div id="detailList" class="document-list"></div>
+
+                <div class="empty-state" id="detailEmpty" hidden>
+                    <div class="empty-icon"><svg class="icon"><use href="#i-file"/></svg></div>
+                    <h4>This collection is empty</h4>
+                    <p>Add documents from your archive.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/common.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/detail.js"></script>
+<script src="js/collections.js"></script>
+
+</body>
+</html>
